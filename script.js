@@ -1,0 +1,1 @@
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('s').textContent='Form eksiksiz dolduruldu. Bu örnek sürümde bilgiler henüz gönderilmiyor.'})

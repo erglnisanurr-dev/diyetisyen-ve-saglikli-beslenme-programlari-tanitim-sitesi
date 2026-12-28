@@ -1,0 +1,29 @@
+:root{--bg:#f1f7ee;--ink:#17341f;--line:#bfd4bd;--leaf:#2f7d46;--on:#fff;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#102017;--ink:#e6f1e4;--line:#31513b;--leaf:#7fcf8f;--on:#0c1b11}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#102017;--ink:#e6f1e4;--line:#31513b;--leaf:#7fcf8f;--on:#0c1b11}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+main,header,footer{max-width:58rem;margin:auto;padding:1.25rem}
+a{color:var(--leaf)}
+nav{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.hero{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;padding:3rem 0}
+.hero>div:first-child{flex:1 1 20rem}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;margin:0 0 1rem}
+h2{margin:3rem 0 1rem;font-size:1.8rem}
+.btn{display:inline-block;background:var(--leaf);color:var(--on);padding:.7rem 1.3rem;border-radius:2rem;text-decoration:none}
+.plate{width:min(17rem,80vw);aspect-ratio:1;margin:auto;border-radius:50%;border:.8rem solid var(--line);background:conic-gradient(#5da85a 0 50%,#e2b54a 0 75%,#c8674f 0)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}
+.row>div{border-top:3px solid var(--leaf);padding-top:.5rem}
+h3{margin:.3rem 0}
+details{border-bottom:1px solid var(--line);padding:.8rem 0}
+summary{cursor:pointer;font-weight:700}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:32rem}
+th,td{border-bottom:1px solid var(--line);padding:.5rem;text-align:right}
+th:first-child,td:first-child{text-align:left}
+form{display:grid;gap:.8rem;max-width:30rem}
+label{display:grid;gap:.2rem}
+input,select,textarea{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:.4rem;padding:.5rem;width:100%}
+option{background:var(--bg)}
+button{font:inherit;border:0;cursor:pointer;justify-self:start}
+.check{display:flex;gap:.5rem;align-items:start}.check input{width:auto;margin-top:.4rem}

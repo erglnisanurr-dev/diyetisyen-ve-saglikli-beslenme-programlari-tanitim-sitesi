@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Dengeli Sofra: Diyetisyen ve Beslenme Programları</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><strong>Dengeli Sofra</strong><span><a href="#programlar">Programlar</a> &nbsp; <a href="#surec">Süreç</a> &nbsp; <a href="#besinler">Besinler</a> &nbsp; <a href="#iletisim">İletişim</a></span></nav></header>
+<main>
+<section class="hero">
+<div><h1>Sevdiğiniz yemeklerle dengeli beslenin</h1>
+<p>Yaşam düzeninize ve hedeflerinize göre hazırlanan, diyetisyen eşliğinde beslenme programları.</p>
+<a class="btn" href="#iletisim">Ön görüşme isteyin</a></div>
+<div><div class="plate" role="img" aria-label="Tabak modeli: yarısı sebze ve meyve, çeyreği tahıl, çeyreği protein"></div><p style="text-align:center">Yarım tabak sebze ve meyve, çeyrek tahıl, çeyrek protein</p></div>
+</section>
+<h2 id="programlar">Programlar</h2>
+<div class="row">
+<div><h3>Kilo yönetimi</h3><p>Sürdürülebilir alışkanlıklar ve düzenli takip.</p></div>
+<div><h3>Sporcu beslenmesi</h3><p>Antrenman düzeninize uygun öğün planlaması.</p></div>
+<div><h3>Gebelik ve emzirme</h3><p>Doktor takibini tamamlayan beslenme desteği.</p></div>
+<div><h3>Kurumsal beslenme</h3><p>Çalışanlar için seminer ve atölyeler.</p></div>
+</div>
+<h2 id="surec">Süreç nasıl işler?</h2>
+<ol><li>Ön görüşmede hedefiniz ve günlük düzeniniz konuşulur.</li><li>Sağlık geçmişiniz ve ölçümleriniz değerlendirilir.</li><li>Kişisel programınız hazırlanır.</li><li>Kontrol görüşmeleriyle program güncellenir.</li></ol>
+<h2 id="besinler">Besin gruplarının kalori ve makro değerleri</h2>
+<p>Değerler 100 g için yaklaşıktır; ürüne ve pişirme yöntemine göre değişir.</p>
+<div class="scroll"><table>
+<thead><tr><th>Grup (örnek besin)</th><th>Enerji (kcal)</th><th>Protein (g)</th><th>Karbonhidrat (g)</th><th>Yağ (g)</th></tr></thead>
+<tbody>
+<tr><td>Tahıl (pişmiş bulgur)</td><td>83</td><td>3,1</td><td>18,6</td><td>0,2</td></tr>
+<tr><td>Süt ürünü (tam yağlı yoğurt)</td><td>61</td><td>3,5</td><td>4,7</td><td>3,3</td></tr>
+<tr><td>Et (pişmiş tavuk göğsü)</td><td>165</td><td>31</td><td>0</td><td>3,6</td></tr>
+<tr><td>Kurubaklagil (pişmiş mercimek)</td><td>116</td><td>9</td><td>20</td><td>0,4</td></tr>
+<tr><td>Sebze (çiğ domates)</td><td>18</td><td>0,9</td><td>3,9</td><td>0,2</td></tr>
+<tr><td>Meyve (elma)</td><td>52</td><td>0,3</td><td>14</td><td>0,2</td></tr>
+<tr><td>Yağ (zeytinyağı)</td><td>884</td><td>0</td><td>0</td><td>100</td></tr>
+<tr><td>Yağlı tohum (ceviz)</td><td>654</td><td>15</td><td>14</td><td>65</td></tr>
+</tbody></table></div>
+<h2>Diyetisyeniniz</h2>
+<p>[Ad Soyad], Beslenme ve Diyetetik lisans mezunu. Eğitim, deneyim ve uzmanlık alanları buraya yazılacak.</p>
+<h2>Sık sorulanlar</h2>
+<details><summary>Görüşmeler çevrim içi yapılabilir mi?</summary><p>Evet, yüz yüze veya görüntülü görüşme seçilebilir.</p></details>
+<details><summary>Yasak listesi veriliyor mu?</summary><p>Program, tercihlerinize ve sağlık durumunuza göre dengeli seçenekler üzerine kurulur.</p></details>
+<h2 id="iletisim">Ön görüşme formu</h2>
+<form id="f">
+<label>Ad soyad<input name="ad" required autocomplete="name"></label>
+<label>E-posta<input type="email" name="eposta" required autocomplete="email"></label>
+<label>Telefon (isteğe bağlı)<input type="tel" name="tel" autocomplete="tel"></label>
+<label>İlgilendiğiniz program<select name="program"><option>Kilo yönetimi</option><option>Sporcu beslenmesi</option><option>Gebelik ve emzirme</option><option>Kurumsal beslenme</option></select></label>
+<label>Mesajınız<textarea name="mesaj" rows="3"></textarea></label>
+<label class="check"><input type="checkbox" required> Bilgilerimin benimle iletişim kurmak için kullanılmasını onaylıyorum.</label>
+<button class="btn">Formu kontrol et</button>
+<p id="s" role="status"></p>
+</form>
+<h3>İletişim</h3>
+<p>E-posta: <a href="mailto:iletisim@example.com">iletisim@example.com</a><br>Adres ve çalışma saatleri: [eklenecek]</p>
+</main>
+<footer><small>Bu sitedeki bilgiler tıbbi tavsiye yerine geçmez.</small></footer>
+<script src="script.js"></script>
+</body>
+</html>
